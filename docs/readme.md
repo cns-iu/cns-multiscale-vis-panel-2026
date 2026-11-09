@@ -2,7 +2,7 @@
 
 Andreas Bueckle<sup>1</sup>, Christiane V. R. Hütter<sup>2,3</sup>, Jörg Menche<sup>2,3,4,5</sup>, Katy Börner<sup>1,6</sup>
 
-<sup>1</sup> Department of Intelligent Systems Engineering, Luddy School of Informatics, Computing, and Engineering, Indiana University, Bloomington, IN, USA\
+<sup>1</sup> Department of Engineering, Luddy School of Informatics, Computing, and Engineering, Indiana University, Bloomington, IN, USA\
 <sup>2</sup> Ludwig Boltzmann Institute for Network Medicine, University of Vienna, Vienna, Austria\
 <sup>3</sup> Department of Structural and Computational Biology, Max Perutz Labs, University of Vienna, Vienna, Austria\
 <sup>4</sup> CeMM Research Center for Molecular Medicine of the Austrian Academy of Sciences, Vienna, Austria\
