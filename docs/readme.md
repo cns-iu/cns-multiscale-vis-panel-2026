@@ -9,6 +9,9 @@ Andreas Bueckle<sup>1</sup>, Christiane V. R. Hütter<sup>2,3</sup>, Jörg Mench
 <sup>5</sup> Faculty of Mathematics, University of Vienna, Vienna, Austria\
 <sup>6</sup> CIFAR MacMillan Multiscale Human, Canadian Institute for Advanced Research (CIFAR), Toronto, ON, Canada
 
+# Recording
+The recording is on [YouTube](https://www.youtube.com/live/4lMlBtyzxqE?si=0AUnx6_tDYeZjH1e&t=13757).
+
 # Time and Date
 **Room**: Hall America South\
 **Time**: Tuesday, Nov 10 @ 13:00 - 14:30 (US/Eastern)
